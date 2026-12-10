@@ -1,16 +1,16 @@
 {
   "dealership": "Kelowna Hyundai",
-  "generated_at": "2026-11-18T15:03:06",
-  "vehicle_count": 514,
+  "generated_at": "2026-12-10T03:12:36",
+  "vehicle_count": 501,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
     {
-      "name": "Volkswagen New Beetle 2010 for salein Kelowna",
-      "vin": "3VWRW2AL3AM002136",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/477754f770b7.html",
+      "name": "Chevrolet Silverado 3500 2004 for salein Kelowna",
+      "vin": "1GCHK332X4F258699",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/7290495684dc.html",
       "condition": "used",
-      "price": 11907.0,
+      "price": 25904.0,
       "price_currency": "CAD"
     },
     {
@@ -22,19 +22,27 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Ford Escape 2015 for salein Kelowna",
-      "vin": "1FMCU0GX1FUB85547",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/556ff2b34d99.html",
+      "name": "Jeep Wrangler 2013 for salein Kelowna",
+      "vin": "1C4BJWEG6DL618197",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/4f6a8e5a1e87.html",
       "condition": "used",
-      "price": 13904.0,
+      "price": 21904.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Honda Civic 2015 for salein Kelowna",
-      "vin": "2HGFB2F47FH021315",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/4fe33b8c58dd.html",
+      "name": "Buick Encore 2015 for salein Kelowna",
+      "vin": "KL4CJGSB3FB044471",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/5f17e6d9112c.html",
       "condition": "used",
-      "price": 13627.0,
+      "price": 14827.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Elantra GT 2015 for salein Kelowna",
+      "vin": "KMHD35LH0FU250195",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/041176ffac04.html",
+      "condition": "used",
+      "price": 11904.0,
       "price_currency": "CAD"
     },
     {
@@ -46,19 +54,43 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Hyundai Sonata 2015 for salein Kelowna",
-      "vin": "5NPE24AFXFH222941",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/e563fd989487.html",
+      "name": "Toyota Highlander 2015 for salein Kelowna",
+      "vin": "5TDDKRFH4FS100105",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/39938cf2a606.html",
       "condition": "used",
-      "price": 11904.0,
+      "price": 27904.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Hyundai Tucson 2016 for salein Kelowna",
-      "vin": "KM8J3CA40GU091977",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/5b2e5f98ec3c.html",
+      "name": "BMW 3 Series 2016 for salein Kelowna",
+      "vin": "WBA8B7C51GK487282",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/232900e984f0.html",
       "condition": "used",
-      "price": 11904.0,
+      "price": 33908.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Chevrolet Silverado 1500 2016 for salein Kelowna",
+      "vin": "1GCNCNEH6GZ303895",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/4273f6b08876.html",
+      "condition": "used",
+      "price": 13907.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "GMC Canyon 2016 for salein Kelowna",
+      "vin": "1GTG6DE37G1348227",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/5ef2e7da82b2.html",
+      "condition": "used",
+      "price": 28904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Sonata 2016 for salein Kelowna",
+      "vin": "5NPE34AB6GH426602",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/76237ffb9aa3.html",
+      "condition": "used",
+      "price": 15904.0,
       "price_currency": "CAD"
     },
     {
@@ -70,19 +102,19 @@
       "price_currency": "CAD"
     },
     {
-      "name": "RAM 1500 2016 for salein Kelowna",
-      "vin": "1C6RR7LT6GS157081",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/09b8717fd2b0.html",
+      "name": "BMW X3 2017 for salein Kelowna",
+      "vin": "5UXWX7C36H0U44580",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/7771773dc08a.html",
       "condition": "used",
-      "price": 25904.0,
+      "price": 19904.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Honda Pilot 2017 for salein Kelowna",
-      "vin": "5FNYF6H89HB506759",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/98dc3be44d50.html",
+      "name": "Honda CR-V 2017 for salein Kelowna",
+      "vin": "2HKRW2H53HH103591",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/26f13442acfd.html",
       "condition": "used",
-      "price": 22904.0,
+      "price": 24904.0,
       "price_currency": "CAD"
     },
     {
@@ -94,11 +126,51 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Hyundai Elantra 2017 for salein Kelowna",
+      "vin": "KMHD84LFXHU243784",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/09d998b29e64.html",
+      "condition": "used",
+      "price": 16904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Compass 2017 for salein Kelowna",
+      "vin": "1C4NJDAB3HD129283",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/c5d8d01dcd88.html",
+      "condition": "used",
+      "price": 13904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Lexus RX 350 2017 for salein Kelowna",
       "vin": "2T2BZMCA8HC120409",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/832d486b6e22.html",
       "condition": "used",
       "price": 26904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Rogue 2017 for salein Kelowna",
+      "vin": "5N1AT2MT7HC792018",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/d8ea5c1e7702.html",
+      "condition": "used",
+      "price": 13904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Titan 2017 for salein Kelowna",
+      "vin": "1N6AA1E56HN518783",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/2db49b3b1619.html",
+      "condition": "used",
+      "price": 30907.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Subaru Forester 2017 for salein Kelowna",
+      "vin": "JF2SJESC8HH409095",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/68fadf26bf5d.html",
+      "condition": "used",
+      "price": 22904.0,
       "price_currency": "CAD"
     },
     {
@@ -110,35 +182,27 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Chevrolet Cruze 2018 for salein Kelowna",
-      "vin": "3G1BF6SM8JS627526",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/732a4c396ebf.html",
+      "name": "Toyota Tacoma 2017 for salein Kelowna",
+      "vin": "5TFDZ5BN6HX014484",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/88da0664f837.html",
       "condition": "used",
-      "price": 16904.0,
+      "price": 36904.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Honda CR-V 2018 for salein Kelowna",
-      "vin": "2HKRW2H97JH103442",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/f49a1635476e.html",
-      "condition": "used",
-      "price": 22904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Honda Civic Hatchback 2018 for salein Kelowna",
+      "name": "Honda Civic 2018 for salein Kelowna",
       "vin": "SHHFK7H91JU304780",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/b1195b1c9cfd.html",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/bcc4a1fabe37.html",
       "condition": "used",
-      "price": 21904.0,
+      "price": 21754.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Hyundai Elantra 2018 for salein Kelowna",
-      "vin": "KMHD84LF7JU551145",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/fbaec775cfc7.html",
+      "name": "Hyundai Elantra GT 2018 for salein Kelowna",
+      "vin": "KMHH55LC0JU021539",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/a459c35427fc.html",
       "condition": "used",
-      "price": 13908.0,
+      "price": 17904.0,
       "price_currency": "CAD"
     },
     {
@@ -150,6 +214,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Hyundai Kona 2018 for salein Kelowna",
+      "vin": "KM8K1CAA6JU109423",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/54c42a392000.html",
+      "condition": "used",
+      "price": 15904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Jeep Cherokee 2018 for salein Kelowna",
       "vin": "1C4PJMDX1JD543698",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/f6d1d67a5218.html",
@@ -158,11 +230,51 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Lexus NX 2018 for salein Kelowna",
-      "vin": "JTJBARBZXJ2169869",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/d3296197eb51.html",
+      "name": "Kia Sedona 2018 for salein Kelowna",
+      "vin": "KNDMC5C19J6358190",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/464dc822eafe.html",
       "condition": "used",
-      "price": 31804.0,
+      "price": 20904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Kia Sorento 2018 for salein Kelowna",
+      "vin": "5XYPGDA52JG379820",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/9045e91f0f58.html",
+      "condition": "used",
+      "price": 12904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Kia Soul 2018 for salein Kelowna",
+      "vin": "KNDJX3AA3J7535163",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/15554553298d.html",
+      "condition": "used",
+      "price": 15904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda CX-5 2018 for salein Kelowna",
+      "vin": "JM3KFBCM1J0448404",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/76f50a4e57f3.html",
+      "condition": "used",
+      "price": 23907.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda CX-9 2018 for salein Kelowna",
+      "vin": "JM3TCBDY0J0221400",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/e1930d1ac277.html",
+      "condition": "used",
+      "price": 21904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mitsubishi Outlander PHEV 2018 for salein Kelowna",
+      "vin": "JA4J24A58JZ617153",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/8aaac8e159da.html",
+      "condition": "used",
+      "price": 17904.0,
       "price_currency": "CAD"
     },
     {
@@ -190,27 +302,35 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Ford Mustang 2019 for salein Kelowna",
-      "vin": "1FA6P8TH1K5110993",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/e6921cd089ea.html",
+      "name": "Chevrolet Spark 2019 for salein Kelowna",
+      "vin": "KL8CD6SA4KC708093",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/c979fe8c786f.html",
       "condition": "used",
-      "price": 20904.0,
+      "price": 13327.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Genesis G70 2019 for salein Kelowna",
-      "vin": "KMTG74LE8KU011172",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/dd545ce7c00d.html",
+      "name": "Ford Super Duty F-250 SRW 2019 for salein Kelowna",
+      "vin": "1FT7X2B69KEC01389",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/415182873917.html",
       "condition": "used",
-      "price": 22904.0,
+      "price": 19904.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Honda Civic Sedan 2019 for salein Kelowna",
-      "vin": "2HGFC2F58KH022358",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/6fa91d7eff15.html",
+      "name": "Hyundai Elantra GT 2019 for salein Kelowna",
+      "vin": "KMHH35LEXKU116635",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/b71a3239946f.html",
       "condition": "used",
-      "price": 20727.0,
+      "price": 11904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai IONIQ Electric Plus 2019 for salein Kelowna",
+      "vin": "KMHC65LD4KU107146",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/cd099ade0932.html",
+      "condition": "used",
+      "price": 16904.0,
       "price_currency": "CAD"
     },
     {
@@ -222,19 +342,27 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Infiniti QX50 2019 for salein Kelowna",
-      "vin": "3PCAJ5M39KF127577",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/004e03e5ac81.html",
+      "name": "Hyundai Santa Fe XL 2019 for salein Kelowna",
+      "vin": "KM8SNDHF8KU301729",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/beaf724fa9d6.html",
       "condition": "used",
       "price": 17904.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Infiniti QX60 2019 for salein Kelowna",
-      "vin": "5N1DL0MM9KC523441",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/8a6b4a3f0d82.html",
+      "name": "Hyundai Sonata 2019 for salein Kelowna",
+      "vin": "5NPE34AF8KH785543",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/ad7964e8d209.html",
       "condition": "used",
-      "price": 21709.0,
+      "price": 15904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Compass 2019 for salein Kelowna",
+      "vin": "3C4NJDDBXKT806133",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/cb2147e2126e.html",
+      "condition": "used",
+      "price": 14404.0,
       "price_currency": "CAD"
     },
     {
@@ -246,19 +374,19 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Mazda CX-5 2019 for salein Kelowna",
+      "vin": "JM3KFBCM5K0670171",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/72e0b72d6106.html",
+      "condition": "used",
+      "price": 20904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Mitsubishi Eclipse Cross 2019 for salein Kelowna",
       "vin": "JA4AT3AA4KZ603837",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/469f885db696.html",
       "condition": "used",
       "price": 16904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Nissan Kicks 2019 for salein Kelowna",
-      "vin": "3N1CP5CU4KL501812",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/7813b28f4c12.html",
-      "condition": "used",
-      "price": 14727.0,
       "price_currency": "CAD"
     },
     {
@@ -278,11 +406,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Acura RDX 2020 for salein Kelowna",
-      "vin": "5J8TC2H95LL803264",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/63c3b111ac24.html",
+      "name": "Toyota Tacoma 2019 for salein Kelowna",
+      "vin": "5TFCZ5AN8KX174970",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/d27750e4badc.html",
       "condition": "used",
-      "price": 39709.0,
+      "price": 47904.0,
       "price_currency": "CAD"
     },
     {
@@ -294,17 +422,17 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Hyundai Elantra GT 2020 for salein Kelowna",
-      "vin": "KMHH55LC3LU135487",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/2fe7a281c3e4.html",
+      "name": "Ford Mustang 2020 for salein Kelowna",
+      "vin": "1FA6P8TH3L5140238",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/f1128477266c.html",
       "condition": "used",
-      "price": 15904.0,
+      "price": 28904.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Hyundai IONIQ Electric Plus 2020 for salein Kelowna",
+      "name": "Hyundai IONIQ Plug-In Hybrid 2020 for salein Kelowna",
       "vin": "KMHC65LD7LU232711",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/8445ae037e00.html",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/8b7ceecc44fe.html",
       "condition": "used",
       "price": 19904.0,
       "price_currency": "CAD"
@@ -326,6 +454,22 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Jeep Cherokee 2020 for salein Kelowna",
+      "vin": "1C4PJMBN8LD553858",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/9f1a76ff682b.html",
+      "condition": "used",
+      "price": 21904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Grand Cherokee 2020 for salein Kelowna",
+      "vin": "1C4RJFAG6LC322745",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/010de9bc64c8.html",
+      "condition": "used",
+      "price": 26904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Jeep Wrangler 2020 for salein Kelowna",
       "vin": "1C4HJXEG7LW191951",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/74d70c5800ee.html",
@@ -342,22 +486,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Mazda CX-9 2020 for salein Kelowna",
-      "vin": "JM3TCBCY7L0420741",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/66e83d33c0e6.html",
-      "condition": "used",
-      "price": 27904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mitsubishi Eclipse Cross 2020 for salein Kelowna",
-      "vin": "JA4AT4AA4LZ611847",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/380f57c3b415.html",
-      "condition": "used",
-      "price": 20408.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Mitsubishi Outlander PHEV 2020 for salein Kelowna",
       "vin": "JA4J24A58LZ612764",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/b35225bd7718.html",
@@ -366,19 +494,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Toyota 4Runner 2020 for salein Kelowna",
-      "vin": "JTEBU5JR6L5804281",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/5e90a1d813a0.html",
+      "name": "Toyota Sienna 2020 for salein Kelowna",
+      "vin": "5TDEZ3DC9LS248167",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/1f3af1b2b018.html",
       "condition": "used",
-      "price": 52904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Toyota Tacoma 2020 for salein Kelowna",
-      "vin": "5TFDZ5BN5LX055522",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/495946eadbc5.html",
-      "condition": "used",
-      "price": 48904.0,
+      "price": 41904.0,
       "price_currency": "CAD"
     },
     {
@@ -390,19 +510,43 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Hyundai Elantra Hybrid 2021 for salein Kelowna",
-      "vin": "KMHLM4AJ8MU004663",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/e7b1ec9c8384.html",
+      "name": "Audi SQ8 2021 for salein Kelowna",
+      "vin": "WA1AWAF16MD022084",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/f04e4c041c7d.html",
       "condition": "used",
-      "price": 24027.0,
+      "price": 65904.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Hyundai IONIQ Plug-In Hybrid 2021 for salein Kelowna",
-      "vin": "KMHC65LD8MU261328",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/08bf851b69d7.html",
+      "name": "Chevrolet Silverado 1500 2021 for salein Kelowna",
+      "vin": "1GCPYCEF3MZ306410",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/9e5b7f89f0c2.html",
       "condition": "used",
-      "price": 19904.0,
+      "price": 40754.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford Bronco Sport 2021 for salein Kelowna",
+      "vin": "3FMCR9A61MRB39016",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/6588ca43e9c2.html",
+      "condition": "used",
+      "price": 18327.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Genesis G70 2021 for salein Kelowna",
+      "vin": "KMTG64LAXMU067522",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/9f8a61a48964.html",
+      "condition": "used",
+      "price": 30904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Kona Electric 2021 for salein Kelowna",
+      "vin": "KM8K23AG9MU133480",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/412b1e4143dd.html",
+      "condition": "used",
+      "price": 23904.0,
       "price_currency": "CAD"
     },
     {
@@ -422,19 +566,19 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Hyundai Sonata Hybrid 2021 for salein Kelowna",
+      "vin": "KMHL34JJXMA026734",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/47487b1c7b01.html",
+      "condition": "used",
+      "price": 28904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Hyundai Venue 2021 for salein Kelowna",
       "vin": "KMHRC8A35MU090150",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/f701b392a325.html",
       "condition": "used",
       "price": 15904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Jeep Gladiator 2021 for salein Kelowna",
-      "vin": "1C6JJTEG5ML598400",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/5905572a2785.html",
-      "condition": "used",
-      "price": 39904.0,
       "price_currency": "CAD"
     },
     {
@@ -446,11 +590,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Kia Forte5 2021 for salein Kelowna",
-      "vin": "KNAF55ACXM5097120",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/399c6b897b47.html",
+      "name": "Kia Forte 2021 for salein Kelowna",
+      "vin": "3KPF54ADXME344596",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/18a7276467da.html",
       "condition": "used",
-      "price": 17904.0,
+      "price": 16904.0,
       "price_currency": "CAD"
     },
     {
@@ -478,19 +622,27 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Nissan Sentra 2021 for salein Kelowna",
+      "vin": "3N1AB8BV2MY316035",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/6a61eb48c581.html",
+      "condition": "used",
+      "price": 19904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "RAM 1500 2021 for salein Kelowna",
+      "vin": "1C6SRFVT1MN585515",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/26daa8c9123a.html",
+      "condition": "used",
+      "price": 38904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "RAM 1500 Classic 2021 for salein Kelowna",
       "vin": "3C6RR7KTXMG548478",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/14e5e6042cdd.html",
       "condition": "used",
       "price": 28904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Tesla Model Y 2021 for salein Kelowna",
-      "vin": "5YJYGDEE8MF229916",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/e0f97586cb90.html",
-      "condition": "used",
-      "price": 39904.0,
       "price_currency": "CAD"
     },
     {
@@ -510,19 +662,27 @@
       "price_currency": "CAD"
     },
     {
-      "name": "BMW iX 2022 for salein Kelowna",
-      "vin": "WB523CF05NCJ71563",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/373dea24f3df.html",
+      "name": "Toyota Tundra 2021 for salein Kelowna",
+      "vin": "5TFUY5F12MX023378",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/90adcce4447e.html",
       "condition": "used",
-      "price": 49404.0,
+      "price": 42904.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Honda CR-V 2022 for salein Kelowna",
-      "vin": "2HKRW2H99NH219120",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/b25bad244cfa.html",
+      "name": "Ford Bronco Sport 2022 for salein Kelowna",
+      "vin": "3FMCR9C6XNRD86047",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/ce3278e10f8f.html",
       "condition": "used",
-      "price": 36904.0,
+      "price": 24904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford F-150 2022 for salein Kelowna",
+      "vin": "1FTFW1E89NKE09168",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/be2858d1234a.html",
+      "condition": "used",
+      "price": 48904.0,
       "price_currency": "CAD"
     },
     {
@@ -534,11 +694,35 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Hyundai Santa Cruz 2022 for salein Kelowna",
+      "vin": "5NTJCDAF7NH026340",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/9650e4bb7c95.html",
+      "condition": "used",
+      "price": 31904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Sonata 2022 for salein Kelowna",
+      "vin": "KMHL44J2XNA220235",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/ee3a7446dc54.html",
+      "condition": "used",
+      "price": 24204.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Hyundai Tucson Hybrid 2022 for salein Kelowna",
       "vin": "KM8JCCA10NU021477",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/b98c53851b4a.html",
       "condition": "used",
       "price": 31904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Tucson Plug-In Hybrid 2022 for salein Kelowna",
+      "vin": "KM8JDDA27NU038935",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/c9fa23bc5e04.html",
+      "condition": "used",
+      "price": 38904.0,
       "price_currency": "CAD"
     },
     {
@@ -566,27 +750,19 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Jeep Grand Cherokee 4xe 2022 for salein Kelowna",
+      "vin": "1C4RJYB65N8735084",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/3d9d67a4e10d.html",
+      "condition": "used",
+      "price": 43904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Jeep Grand Cherokee L 2022 for salein Kelowna",
       "vin": "1C4RJKAG3N8573401",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/3e95541672a6.html",
       "condition": "used",
       "price": 35908.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Jeep Wrangler 2022 for salein Kelowna",
-      "vin": "1C4HJXEG8NW250766",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/4111d1982213.html",
-      "condition": "used",
-      "price": 37904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Kia Rio5 2022 for salein Kelowna",
-      "vin": "3KPA25AD9NE486092",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/9ec7f2d253c3.html",
-      "condition": "used",
-      "price": 16904.0,
       "price_currency": "CAD"
     },
     {
@@ -611,6 +787,38 @@
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/a74e5f7dec83.html",
       "condition": "used",
       "price": 60904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Genesis G80 2023 for salein Kelowna",
+      "vin": "KMTGB4SC0PU141839",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/ac9de8807154.html",
+      "condition": "used",
+      "price": 38709.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Honda Accord Sedan 2023 for salein Kelowna",
+      "vin": "1HGCY1F30PA800641",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/942f4024e86f.html",
+      "condition": "used",
+      "price": 26904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai IONIQ 6 2023 for salein Kelowna",
+      "vin": "KMHM34AA1PA048050",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/939c63930327.html",
+      "condition": "used",
+      "price": 34904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Kona Electric 2023 for salein Kelowna",
+      "vin": "KM8K23AG4PU189976",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/ca02c115eecb.html",
+      "condition": "used",
+      "price": 29904.0,
       "price_currency": "CAD"
     },
     {
@@ -654,19 +862,19 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Jeep Grand Cherokee 2023 for salein Kelowna",
+      "vin": "1C4RJHBG0PC527722",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/dcd1688db750.html",
+      "condition": "used",
+      "price": 43904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Jeep Grand Wagoneer 2023 for salein Kelowna",
       "vin": "1C4SJVGPXPS552643",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/6aedcf4c2e7c.html",
       "condition": "used",
       "price": 62404.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Jeep Wrangler 4 Door 2023 for salein Kelowna",
-      "vin": "1C4HJXEN3PW626615",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/6063cbbc5919.html",
-      "condition": "used",
-      "price": 39904.0,
       "price_currency": "CAD"
     },
     {
@@ -702,6 +910,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Kia Soul 2023 for salein Kelowna",
+      "vin": "KNDJ33AU5P7847015",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/5c21b5272c5c.html",
+      "condition": "used",
+      "price": 21754.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Kia Sportage 2023 for salein Kelowna",
       "vin": "KNDPUCAF0P7049594",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/28783bd49d0b.html",
@@ -726,6 +942,22 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Lexus RX 350 2023 for salein Kelowna",
+      "vin": "2T2BAMCA5PC028082",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/ebe80cabf007.html",
+      "condition": "used",
+      "price": 55904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda CX-5 2023 for salein Kelowna",
+      "vin": "JM3KFBCM1P0113846",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/be8becb33fbe.html",
+      "condition": "used",
+      "price": 30754.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Mazda CX-50 2023 for salein Kelowna",
       "vin": "7MMVABDY0PN148077",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/98d4ca7e02d3.html",
@@ -742,6 +974,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Mitsubishi Outlander PHEV 2023 for salein Kelowna",
+      "vin": "JA4T5UA99PZ607503",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/685d3acc8787.html",
+      "condition": "used",
+      "price": 39904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Nissan Rogue 2023 for salein Kelowna",
       "vin": "JN8BT3BB3PW189660",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/84e977e2a7fc.html",
@@ -755,6 +995,14 @@
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/1613146edcae.html",
       "condition": "used",
       "price": 18404.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Versa 2023 for salein Kelowna",
+      "vin": "3N1CN8FV6PL866947",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/81626f01c736.html",
+      "condition": "used",
+      "price": 20727.0,
       "price_currency": "CAD"
     },
     {
@@ -790,30 +1038,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Volkswagen Taos 2023 for salein Kelowna",
-      "vin": "3VV2X7B23PM321535",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/17d023249670.html",
-      "condition": "used",
-      "price": 30127.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Volkswagen Tiguan 2023 for salein Kelowna",
-      "vin": "3VV8B7AX7PM040344",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/0ebfe9906686.html",
-      "condition": "used",
-      "price": 28904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Acura RDX 2024 for salein Kelowna",
-      "vin": "5J8TC2H85RL800977",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/9749ef366da5.html",
-      "condition": "used",
-      "price": 51904.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Chrysler Pacifica 2024 for salein Kelowna",
       "vin": "2C4RC3BG5RR193775",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/81e21865d246.html",
@@ -838,19 +1062,27 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Ford Super Duty F-350 SRW 2024 for salein Kelowna",
-      "vin": "1FT8W3BM0REC24162",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/eac8edc0921d.html",
+      "name": "Ford Mustang Mach-E 2024 for salein Kelowna",
+      "vin": "3FMTK1S57RMA25683",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/c43fcdd6e59f.html",
       "condition": "used",
-      "price": 97904.0,
+      "price": 39827.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Genesis GV70 2024 for salein Kelowna",
-      "vin": "KMUMAET1XRU007363",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/7a34cbecff3d.html",
+      "name": "GMC Sierra 1500 2024 for salein Kelowna",
+      "vin": "1GTUUDE85RZ371059",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/a770992123ec.html",
       "condition": "used",
-      "price": 59404.0,
+      "price": 58908.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Honda CR-V 2024 for salein Kelowna",
+      "vin": "2HKRS4H55RH102922",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/0445456616ab.html",
+      "condition": "used",
+      "price": 38904.0,
       "price_currency": "CAD"
     },
     {
@@ -926,6 +1158,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Hyundai Tucson Plug-In Hybrid 2024 for salein Kelowna",
+      "vin": "KM8JDDD28RU206812",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/4726b1132254.html",
+      "condition": "used",
+      "price": 42904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Hyundai Venue 2024 for salein Kelowna",
       "vin": "KMHRC8A39RU301406",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/8694bc4b4572.html",
@@ -934,11 +1174,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Jeep Grand Cherokee 2024 for salein Kelowna",
-      "vin": "1C4RJHBG1RC205321",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/7f24a2e892bc.html",
+      "name": "Jeep Gladiator 2024 for salein Kelowna",
+      "vin": "1C6HJTAGXRL124972",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/db9b2a541fb8.html",
       "condition": "used",
-      "price": 36878.0,
+      "price": 42754.0,
       "price_currency": "CAD"
     },
     {
@@ -958,11 +1198,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Kia Seltos 2024 for salein Kelowna",
-      "vin": "KNDEU2AA5R7606136",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/5082417f3481.html",
+      "name": "Kia Sorento 2024 for salein Kelowna",
+      "vin": "5XYRKDJF7RG292958",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/8c6f961b57e9.html",
       "condition": "used",
-      "price": 22506.0,
+      "price": 41904.0,
       "price_currency": "CAD"
     },
     {
@@ -1030,14 +1270,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Nissan Armada 2024 for salein Kelowna",
-      "vin": "JN8AY2BDXR9707113",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/e7417ab4ec74.html",
-      "condition": "used",
-      "price": 39904.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Nissan Kicks 2024 for salein Kelowna",
       "vin": "3N1CP5DV0RL551642",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/70ef920a7c8c.html",
@@ -1078,6 +1310,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Toyota Corolla 2024 for salein Kelowna",
+      "vin": "JTDBDMHE6R3011973",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/88e237bc60c3.html",
+      "condition": "used",
+      "price": 31904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Toyota Corolla Hybrid 2024 for salein Kelowna",
       "vin": "JTDBCMFE0R3040522",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/314265087630.html",
@@ -1099,6 +1339,14 @@
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/9b4dfd9d5625.html",
       "condition": "used",
       "price": 27904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Audi Q3 2025 for salein Kelowna",
+      "vin": "WA1AUCF38S1067285",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/d2629896f40f.html",
+      "condition": "used",
+      "price": 34907.0,
       "price_currency": "CAD"
     },
     {
@@ -1126,19 +1374,19 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Chevrolet Silverado 1500 2025 for salein Kelowna",
+      "vin": "2GCUKDEDXS1125724",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/cccdb2269171.html",
+      "condition": "used",
+      "price": 44904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Chevrolet Trax 2025 for salein Kelowna",
       "vin": "KL77LGE20SC317011",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/29bf5817802a.html",
       "condition": "used",
       "price": 26904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Ford Bronco Sport 2025 for salein Kelowna",
-      "vin": "3FMCR9BN5SRE29701",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/f6640976a42b.html",
-      "condition": "used",
-      "price": 33908.0,
       "price_currency": "CAD"
     },
     {
@@ -1190,6 +1438,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "GMC Sierra 1500 2025 for salein Kelowna",
+      "vin": "3GTUUGE81SG162571",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/91b8701378f8.html",
+      "condition": "used",
+      "price": 70754.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "GMC Sierra 3500 HD 2025 for salein Kelowna",
       "vin": "1GT4UVEY4SF315577",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/6b5380f88b57.html",
@@ -1203,14 +1459,6 @@
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/758b4a47793f.html",
       "condition": "used",
       "price": 49709.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Genesis GV80 2025 for salein Kelowna",
-      "vin": "KMUHCESC0SU218818",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/3d6e9f97372b.html",
-      "condition": "used",
-      "price": 71047.0,
       "price_currency": "CAD"
     },
     {
@@ -1302,11 +1550,75 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Hyundai Tucson 2025 for salein Kelowna",
+      "vin": "5NMJBCDE8SH525929",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/2b8ce26437ec.html",
+      "condition": "used",
+      "price": 31904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Tucson Hybrid 2025 for salein Kelowna",
+      "vin": "KM8JCDD15SU309959",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/9002199f48b9.html",
+      "condition": "used",
+      "price": 40904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Venue 2025 for salein Kelowna",
+      "vin": "KMHRC8A38SU352241",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/bcc558508a4d.html",
+      "condition": "used",
+      "price": 20097.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Infiniti QX60 2025 for salein Kelowna",
+      "vin": "5N1AL1HU4SC330892",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/f54cd0ab6636.html",
+      "condition": "used",
+      "price": 54709.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Gladiator 2025 for salein Kelowna",
+      "vin": "1C6RJTBG8SL517362",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/1d502a20ced1.html",
+      "condition": "used",
+      "price": 58904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Wrangler 4 Door 2025 for salein Kelowna",
+      "vin": "1C4PJXEG4SW633501",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/21dccfd72cea.html",
+      "condition": "used",
+      "price": 43904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Kia Seltos 2025 for salein Kelowna",
+      "vin": "KNDEUCAA6S7730489",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/b812514380a9.html",
+      "condition": "used",
+      "price": 27404.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Kia Sorento 2025 for salein Kelowna",
       "vin": "5XYRGDJC6SG358381",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/00359ffb7924.html",
       "condition": "used",
       "price": 36904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Kia Sportage 2025 for salein Kelowna",
+      "vin": "KNDPUCDF0S7383550",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/8daa36339f0c.html",
+      "condition": "used",
+      "price": 29397.0,
       "price_currency": "CAD"
     },
     {
@@ -1318,6 +1630,70 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Mazda CX-5 2025 for salein Kelowna",
+      "vin": "JM3KFBCL4S0742825",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/573d1b9fedb9.html",
+      "condition": "used",
+      "price": 33404.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mitsubishi Outlander 2025 for salein Kelowna",
+      "vin": "JA4J4UA8XSZ626877",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/7a309ca409c4.html",
+      "condition": "used",
+      "price": 29904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mitsubishi RVR 2025 for salein Kelowna",
+      "vin": "JA4AJUAU7SU605472",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/e8f74fc16dc3.html",
+      "condition": "used",
+      "price": 24904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Kicks 2025 for salein Kelowna",
+      "vin": "3N8AP6CB6SL416192",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/b8fbabd3266c.html",
+      "condition": "used",
+      "price": 27404.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Kicks Play 2025 for salein Kelowna",
+      "vin": "3N1CP5CV5SL476217",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/07712c8d78f6.html",
+      "condition": "used",
+      "price": 20904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Rogue 2025 for salein Kelowna",
+      "vin": "JN8BT3AB9SW431619",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/85476b6a4454.html",
+      "condition": "used",
+      "price": 26904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Sentra 2025 for salein Kelowna",
+      "vin": "3N1AB8CV1SY210591",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/101c32bbcc8b.html",
+      "condition": "used",
+      "price": 20904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Versa 2025 for salein Kelowna",
+      "vin": "3N1CN8EV4SL863720",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/f2d773411c1a.html",
+      "condition": "used",
+      "price": 20904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Polestar Polestar 2 2025 for salein Kelowna",
       "vin": "YSMFD3KA1SL314123",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/8e9a3f55e7bb.html",
@@ -1326,11 +1702,27 @@
       "price_currency": "CAD"
     },
     {
+      "name": "RAM 1500 2025 for salein Kelowna",
+      "vin": "1C6SRFFP0SN514658",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/1920d5093be8.html",
+      "condition": "used",
+      "price": 50904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Subaru Crosstrek 2025 for salein Kelowna",
       "vin": "JF2GUHFC3S8342194",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/816481f6a034.html",
       "condition": "used",
       "price": 31904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Subaru Forester 2025 for salein Kelowna",
+      "vin": "JF2SKEHC5SH406974",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/6e5ebba50ffb.html",
+      "condition": "used",
+      "price": 42904.0,
       "price_currency": "CAD"
     },
     {
@@ -1358,6 +1750,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Volkswagen Atlas 2025 for salein Kelowna",
+      "vin": "1V2FR2CA9SC542729",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/68efb5a6cdc3.html",
+      "condition": "used",
+      "price": 52907.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Volkswagen Jetta 2025 for salein Kelowna",
       "vin": "3VWCX7BU4SM094074",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/7cf8eec7a0f5.html",
@@ -1366,11 +1766,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Chevrolet Blazer 2026 for salein Kelowna",
-      "vin": "3GNKBKRS0TS123479",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/2bbd2cdd8529.html",
+      "name": "Volkswagen Taos 2025 for salein Kelowna",
+      "vin": "3VVUC7B27SM050413",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/d88991e82b95.html",
       "condition": "used",
-      "price": 53797.0,
+      "price": 27404.0,
       "price_currency": "CAD"
     },
     {
@@ -1382,19 +1782,27 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Chevrolet Silverado 1500 2026 for salein Kelowna",
+      "vin": "2GCUKDED7T1128016",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/5aa4f261f84f.html",
+      "condition": "used",
+      "price": 48404.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Chrysler Grand Caravan 2026 for salein Kelowna",
+      "vin": "2C4RC1ZG5TR227246",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/9c865a5e7604.html",
+      "condition": "used",
+      "price": 44904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Ford Bronco Sport 2026 for salein Kelowna",
       "vin": "3FMCR9CN4TRE15756",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/ce4632ac5958.html",
       "condition": "used",
       "price": 35908.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Ford Maverick Hybrid 2026 for salein Kelowna",
-      "vin": "3FTTW8H3XTRA30250",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/deddebd4a38f.html",
-      "condition": "used",
-      "price": 42897.0,
       "price_currency": "CAD"
     },
     {
@@ -1406,6 +1814,38 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Hyundai Palisade 2026 for salein Kelowna",
+      "vin": "KM8RGES20TU076549",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/c120718931fa.html",
+      "condition": "used",
+      "price": 50904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Compass 2026 for salein Kelowna",
+      "vin": "3C4NJDAN3TT216629",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/bf315504e313.html",
+      "condition": "used",
+      "price": 32904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Gladiator 2026 for salein Kelowna",
+      "vin": "1C6PJTAG2TL154874",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/d03f4f28237d.html",
+      "condition": "used",
+      "price": 45904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Kia EV9 2026 for salein Kelowna",
+      "vin": "KNDAB5S19T6078943",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/2d9dd2180051.html",
+      "condition": "used",
+      "price": 57904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Mazda CX-90 MHEV 2026 for salein Kelowna",
       "vin": "JM3KKCHD3T1378413",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/a3bc418ec58b.html",
@@ -1414,11 +1854,27 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Toyota Corolla Hybrid 2026 for salein Kelowna",
+      "vin": "JTDBCMFE2T3143903",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/056bc168290d.html",
+      "condition": "used",
+      "price": 34904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Volkswagen Taos 2026 for salein Kelowna",
       "vin": "3VV2C7B26TM027407",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/2b9cc22406d1.html",
       "condition": "used",
       "price": 32904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Toyota Corolla Hatchback 2027 for salein Kelowna",
+      "vin": "JTNK4MBE8V3272908",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/a925054fc0e3.html",
+      "condition": "used",
+      "price": 29404.0,
       "price_currency": "CAD"
     },
     {
@@ -1437,17 +1893,6 @@
       "model": "RAM 1500",
       "condition": "used",
       "price": 11904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2013 Audi TT RS ",
-      "vin": "TRUB3AFK5D1900638",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/f1f9348c3be9.html",
-      "year": 2013,
-      "make": "Audi",
-      "model": "TT RS",
-      "condition": "used",
-      "price": 46404.0,
       "price_currency": "CAD"
     },
     {
@@ -1472,17 +1917,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2014 Chevrolet Trax ",
-      "vin": "3GNCJREB1EL173231",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/3cdae8816654.html",
-      "year": 2014,
-      "make": "Chevrolet",
-      "model": "Trax",
-      "condition": "used",
-      "price": 15908.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2014 International TerraStar ",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/93acc7787503.html",
       "year": 2014,
@@ -1490,17 +1924,6 @@
       "model": "TerraStar",
       "condition": "used",
       "price": 40907.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2014 MINI Paceman ",
-      "vin": "WMWSS7C56EWN71948",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/ebfe429701cd.html",
-      "year": 2014,
-      "make": "MINI",
-      "model": "Paceman",
-      "condition": "used",
-      "price": 15904.0,
       "price_currency": "CAD"
     },
     {
@@ -1518,6 +1941,17 @@
       "name": "2015 Hyundai Santa Fe Sport SEin Kelowna",
       "vin": "5XYZUDLA6FG243564",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/3abd55300ea9.html",
+      "year": 2015,
+      "make": "Hyundai",
+      "model": "Santa Fe",
+      "condition": "used",
+      "price": 11904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2015 Hyundai Santa Fe Sport AWD 4dr 2.0T Limited FULL LOAD! NAVIGATION! POWER TAILGATE! LEATHER!in Kelowna",
+      "vin": "5XYZUDLA9FG244949",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/25a51df11dd5.html",
       "year": 2015,
       "make": "Hyundai",
       "model": "Santa Fe",
@@ -1570,17 +2004,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2016 Ford F-150 ",
-      "vin": "1FTEW1EG2GFD05233",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/df0a15d361b5.html",
-      "year": 2016,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 30908.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2016 Hyundai Accent ",
       "vin": "KMHCT5AE2GU292180",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/2270e5ffc21d.html",
@@ -1592,17 +2015,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2016 Hyundai Elantra 4dr Sdn Auto GLS NO ACCIDENT! ONE OWNER! SUNROOF!in Kelowna",
-      "vin": "KMHDH4AH9GU532187",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/5df252817121.html",
-      "year": 2016,
-      "make": "Hyundai",
-      "model": "Elantra",
-      "condition": "used",
-      "price": 12404.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2016 Hyundai Elantra ",
       "vin": "KMHDH4AH9GU532187",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/b8a4e2b1af2c.html",
@@ -1611,17 +2023,6 @@
       "model": "Elantra",
       "condition": "used",
       "price": 12404.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2016 Hyundai Elantra GT ",
-      "vin": "KMHD35LH0GU262154",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/0aedf2a169c8.html",
-      "year": 2016,
-      "make": "Hyundai",
-      "model": "Elantra",
-      "condition": "used",
-      "price": 15904.0,
       "price_currency": "CAD"
     },
     {
@@ -1658,25 +2059,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2016 Hyundai Tucson Premiumin Kelowna",
-      "vin": "KM8J3CA40GU091977",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/7aa943295bb1.html",
+      "name": "2016 Hyundai Sonata 4dr Sdn 2.0T Auto Sport Ultimate PUSH BUTTON START! SUNROOF! LEATHER!in Kelowna",
+      "vin": "5NPE34AB6GH426602",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/942d60d8333c.html",
       "year": 2016,
       "make": "Hyundai",
-      "model": "Tucson",
+      "model": "Sonata 4dr Sdn 2.0T Auto Sport Ultimate PUSH BUTTON START! SUNROOF! LEATHER!in Kelowna",
       "condition": "used",
-      "price": 11904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2016 Jeep Wrangler ",
-      "vin": "1C4BJWEG6GL177157",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/4d7a17966517.html",
-      "year": 2016,
-      "make": "Jeep",
-      "model": "Wrangler",
-      "condition": "used",
-      "price": 23904.0,
+      "price": 15904.0,
       "price_currency": "CAD"
     },
     {
@@ -1702,17 +2092,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2016 Kia Soul ",
-      "vin": "KNDJX3A55G7842300",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/12348f09f534.html",
-      "year": 2016,
-      "make": "Kia",
-      "model": "Soul",
-      "condition": "used",
-      "price": 12904.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2016 MINI Cooper C ",
       "vin": "WMWZC5C5XGWU03796",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/f6cf2e7e034a.html",
@@ -1721,17 +2100,6 @@
       "model": "Cooper",
       "condition": "used",
       "price": 13904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2016 Subaru Outback ",
-      "vin": "4S4BSCNC4G3238350",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/8f2dd452a273.html",
-      "year": 2016,
-      "make": "Subaru",
-      "model": "Outback",
-      "condition": "used",
-      "price": 20727.0,
       "price_currency": "CAD"
     },
     {
@@ -1768,50 +2136,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Cadillac Ats ",
-      "vin": "1G6AH1RX9H0210467",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/0ab5c976460d.html",
-      "year": 2017,
-      "make": "Cadillac",
-      "model": "Ats",
-      "condition": "used",
-      "price": 18908.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Ford Escape ",
-      "vin": "1FMCU0GD1HUA17321",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/b9ddd2a4b7a2.html",
-      "year": 2017,
-      "make": "Ford",
-      "model": "Escape",
-      "condition": "used",
-      "price": 15904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Ford Super Duty F-350 DRW ",
-      "vin": "1FT8W3DT3HEC27124",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/74a531eb87eb.html",
-      "year": 2017,
-      "make": "Ford",
-      "model": "Super Duty",
-      "condition": "used",
-      "price": 64904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 GMC Canyon ",
-      "vin": "1GTG6CEN4H1295743",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/2edcefbf6e47.html",
-      "year": 2017,
-      "make": "GMC",
-      "model": "Canyon",
-      "condition": "used",
-      "price": 26904.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2017 Hyundai Accent 5dr HB Auto SE ONE OWNER! NO ACCIDENT! LOW KMS!in Kelowna",
       "vin": "KMHCT5AE6HU355184",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/175ec725c74e.html",
@@ -1820,6 +2144,17 @@
       "model": "Accent",
       "condition": "used",
       "price": 14904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2017 Hyundai Elantra 4dr Sdn Auto GL ONE OWNER! HEATED SEATS! BACKUP CAMERA!in Kelowna",
+      "vin": "KMHD84LFXHU243784",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/d8884cabda71.html",
+      "year": 2017,
+      "make": "Hyundai",
+      "model": "Elantra",
+      "condition": "used",
+      "price": 16904.0,
       "price_currency": "CAD"
     },
     {
@@ -1842,17 +2177,6 @@
       "model": "Tucson",
       "condition": "used",
       "price": 15904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Hyundai Tucson SEin Kelowna",
-      "vin": "KM8J3CA49HU350385",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/31b3042cfb1b.html",
-      "year": 2017,
-      "make": "Hyundai",
-      "model": "Tucson",
-      "condition": "used",
-      "price": 16904.0,
       "price_currency": "CAD"
     },
     {
@@ -1900,39 +2224,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Kia Sportage ",
-      "vin": "KNDPRCA69H7108418",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/a3a51ebaaa6e.html",
-      "year": 2017,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "used",
-      "price": 14908.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Mitsubishi Mirage 4dr HB CVT ES GREAT ON GAS! BLUETOOTH! NO ACCIDENT!in Kelowna",
-      "vin": "ML32A3HJ8HH000977",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/0bb1a15860fc.html",
-      "year": 2017,
-      "make": "Mitsubishi",
-      "model": "Mirage",
-      "condition": "used",
-      "price": 11908.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Mitsubishi Mirage ",
-      "vin": "ML32A3HJ8HH000977",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/8e6c40a8c585.html",
-      "year": 2017,
-      "make": "Mitsubishi",
-      "model": "Mirage",
-      "condition": "used",
-      "price": 12908.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2017 Nissan Qashqai AWD 4dr SL CVT SUNROOF! HEATED SEATS! NAVIGATION! LEATHER!in Kelowna",
       "vin": "JN1BJ1CR8HW130268",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/b68c14e074e9.html",
@@ -1966,17 +2257,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Volkswagen Golf SportWagen ",
-      "vin": "3VW017AU9HM520095",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/2c85e971777a.html",
-      "year": 2017,
-      "make": "Volkswagen",
-      "model": "Golf SportWagen",
-      "condition": "used",
-      "price": 18904.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2018 Audi Q3 ",
       "vin": "WA1GCCFSXJR005620",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/9483b9da9170.html",
@@ -1996,17 +2276,6 @@
       "model": "S6",
       "condition": "used",
       "price": 32904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Chevrolet Cruze Hatchback Premier NO ACCIDENT! POWER DRIVER'S SEAT! HEATED SEATS!in Kelowna",
-      "vin": "3G1BF6SM8JS627526",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/56a1064dc2cb.html",
-      "year": 2018,
-      "make": "Chevrolet",
-      "model": "Cruze",
-      "condition": "used",
-      "price": 16904.0,
       "price_currency": "CAD"
     },
     {
@@ -2120,17 +2389,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Hyundai Elantra GL Auto HEATED SEATS! BLUETOOTH! BACKUP CAMERA! ONE OWNER! NO ACCIDENT!in Kelowna",
-      "vin": "KMHD84LF7JU551145",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/060ab137ad14.html",
-      "year": 2018,
-      "make": "Hyundai",
-      "model": "Elantra",
-      "condition": "used",
-      "price": 13908.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2018 Hyundai Santa Fe Sport 2.4L Luxury AWD SUNROOF! LEATHER! BACKUP CAMERA!in Kelowna",
       "vin": "5XYZUDLB9JG557419",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/898a78e3775f.html",
@@ -2150,17 +2408,6 @@
       "model": "Santa Fe",
       "condition": "used",
       "price": 14908.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Hyundai Santa Fe XL ",
-      "vin": "KM8SNDHF4JU290131",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/93f135257c29.html",
-      "year": 2018,
-      "make": "Hyundai",
-      "model": "Santa Fe",
-      "condition": "used",
-      "price": 17727.0,
       "price_currency": "CAD"
     },
     {
@@ -2208,14 +2455,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Mitsubishi Eclipse Cross ",
-      "vin": "JA4AT4AA5JZ607383",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/aced25c44919.html",
+      "name": "2018 Mazda3 Sport GT Auto BACKUP CAMERA! LOW KMS! HEATED SEATS!in Kelowna",
+      "vin": "3MZBN1M38JM171451",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/9d50b1be3792.html",
       "year": 2018,
-      "make": "Mitsubishi",
-      "model": "Eclipse Cross",
+      "make": "Mazda3",
+      "model": "Sport GT Auto BACKUP CAMERA! LOW KMS! HEATED SEATS!in Kelowna",
       "condition": "used",
-      "price": 14894.0,
+      "price": 21904.0,
       "price_currency": "CAD"
     },
     {
@@ -2227,17 +2474,6 @@
       "model": "Murano",
       "condition": "used",
       "price": 20904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Nissan Pathfinder ",
-      "vin": "5N1DR2MM1JC667638",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/73f43ccb2d99.html",
-      "year": 2018,
-      "make": "Nissan",
-      "model": "Pathfinder",
-      "condition": "used",
-      "price": 19904.0,
       "price_currency": "CAD"
     },
     {
@@ -2340,17 +2576,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Dodge Journey ",
-      "vin": "3C4PDDGG9KT739273",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/a1f01852ceee.html",
-      "year": 2019,
-      "make": "Dodge",
-      "model": "Journey",
-      "condition": "used",
-      "price": 20904.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2019 Ford Edge ",
       "vin": "2FMPK4J9XKBC65213",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/4187f25463be.html",
@@ -2384,28 +2609,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 GMC Terrain AWD Denali FULL LOAD! LEATHER! POWER LIFTGATE! NO ACCIDENT!in Kelowna",
-      "vin": "3GKALXEX3KL242673",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/db75ccb0c6ea.html",
-      "year": 2019,
-      "make": "GMC",
-      "model": "Terrain",
-      "condition": "used",
-      "price": 23404.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 GMC Terrain ",
-      "vin": "3GKALXEX3KL242673",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/3f9f7518c094.html",
-      "year": 2019,
-      "make": "GMC",
-      "model": "Terrain",
-      "condition": "used",
-      "price": 24404.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2019 Honda Civic ",
       "vin": "2HGFC2F87KH015458",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/680fc0c5c944.html",
@@ -2428,6 +2631,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2019 Hyundai Elantra GT Luxury Auto SUNROOF! HEATED SEATS! PUSH BUTTON START!in Kelowna",
+      "vin": "KMHH35LEXKU116635",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/b6f61190cd9f.html",
+      "year": 2019,
+      "make": "Hyundai",
+      "model": "Elantra",
+      "condition": "used",
+      "price": 11904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Hyundai Kona 2.0L Essential FWD ONE OWNER! BACKUP CAMERA! HEATED SEATS!in Kelowna",
+      "vin": "KM8K12AA5KU329101",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/33ac1653d8aa.html",
+      "year": 2019,
+      "make": "Hyundai",
+      "model": "Kona",
+      "condition": "used",
+      "price": 14904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2019 Hyundai Kona ",
       "vin": "KM8K2CAA9KU362976",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/7465763d0f29.html",
@@ -2436,28 +2661,6 @@
       "model": "Kona",
       "condition": "used",
       "price": 22908.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Hyundai Santa Fe 2.0T Ultimate AWD NO ACCIDENT! FULL LOAD! NAVIGATION!in Kelowna",
-      "vin": "5NMS5CAA6KH081592",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/1bcbd6ef4de1.html",
-      "year": 2019,
-      "make": "Hyundai",
-      "model": "Santa Fe",
-      "condition": "used",
-      "price": 22904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Hyundai Santa Fe ",
-      "vin": "5NMS2CAD3KH064008",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/81fca6655b69.html",
-      "year": 2019,
-      "make": "Hyundai",
-      "model": "Santa Fe",
-      "condition": "used",
-      "price": 17304.0,
       "price_currency": "CAD"
     },
     {
@@ -2505,6 +2708,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2019 Jeep Compass Trailhawk 4x4 NO ACCIDENT! BACKUP CAMERA! HEATED MIRRORS!in Kelowna",
+      "vin": "3C4NJDDBXKT806133",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/82ea1bb73660.html",
+      "year": 2019,
+      "make": "Jeep",
+      "model": "Compass",
+      "condition": "used",
+      "price": 14404.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2019 Jeep Wrangler ",
       "vin": "1C4GJXAG9KW633077",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/a2a23cfe85cf.html",
@@ -2513,17 +2727,6 @@
       "model": "Wrangler",
       "condition": "used",
       "price": 29904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Kia Forte ",
-      "vin": "3KPF54AD4KE116851",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/8872e32910e0.html",
-      "year": 2019,
-      "make": "Kia",
-      "model": "Forte",
-      "condition": "used",
-      "price": 13904.0,
       "price_currency": "CAD"
     },
     {
@@ -2538,6 +2741,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2019 Nissan Altima 2.5 S Sedan NO ACCIDENT! BACKUP CAMERA! HEATED SEATS! POWER SEAT!in Kelowna",
+      "vin": "1N4BL4BW9KN326531",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/1050ac145f73.html",
+      "year": 2019,
+      "make": "Nissan",
+      "model": "Altima",
+      "condition": "used",
+      "price": 20908.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2019 Nissan Altima ",
       "vin": "1N4BL4BW9KN326531",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/083ca418d9f4.html",
@@ -2546,17 +2760,6 @@
       "model": "Altima",
       "condition": "used",
       "price": 19904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Nissan Murano ",
-      "vin": "5N1AZ2MS9KN137697",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/5285891b7408.html",
-      "year": 2019,
-      "make": "Nissan",
-      "model": "Murano",
-      "condition": "used",
-      "price": 22904.0,
       "price_currency": "CAD"
     },
     {
@@ -2604,17 +2807,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 RAM 2500 ",
-      "vin": "3C6TR5EJ5KG565304",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/07cd85c9a136.html",
-      "year": 2019,
-      "make": "RAM",
-      "model": "2500",
-      "condition": "used",
-      "price": 40904.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2019 Subaru Ascent ",
       "vin": "4S4WMADD6K3403155",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/18b212769926.html",
@@ -2634,17 +2826,6 @@
       "model": "Outback",
       "condition": "used",
       "price": 25727.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Toyota Highlander ",
-      "vin": "5TDDZRFH6KS712733",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/15fb95f8ce59.html",
-      "year": 2019,
-      "make": "Toyota",
-      "model": "Highlander",
-      "condition": "used",
-      "price": 31904.0,
       "price_currency": "CAD"
     },
     {
@@ -2681,17 +2862,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Volkswagen Tiguan ",
-      "vin": "3VV4B7AX1KM048740",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/b0ab80907da4.html",
-      "year": 2019,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "used",
-      "price": 25704.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2020 Chevrolet Silverado 1500 ",
       "vin": "1GCUYHETXLZ180227",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/c1a65a8285d8.html",
@@ -2725,28 +2895,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Ford F-150 ",
-      "vin": "1FTEW1EP6LFC76393",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/12291fb98c42.html",
-      "year": 2020,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 33797.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Hyundai IONIQ Electric ",
-      "vin": "KMHC05LJ9LU062343",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/f7517e0ffa9c.html",
-      "year": 2020,
-      "make": "Hyundai",
-      "model": "IONIQ Electric",
-      "condition": "used",
-      "price": 16904.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2020 Hyundai Kona 2.0L Preferred AWD ONE OWNER! LOW KMS!in Kelowna",
       "vin": "KM8K2CAA4LU500148",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/47285d3195f3.html",
@@ -2755,6 +2903,17 @@
       "model": "Kona",
       "condition": "used",
       "price": 18908.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020 Hyundai Kona 2.0L Preferred AWD NO ACCIDENT! LOW KMS!in Kelowna",
+      "vin": "KM8K2CAA2LU546304",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/7536fc450d63.html",
+      "year": 2020,
+      "make": "Hyundai",
+      "model": "Kona",
+      "condition": "used",
+      "price": 20908.0,
       "price_currency": "CAD"
     },
     {
@@ -2857,28 +3016,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Kia Niro EV ",
-      "vin": "KNDCE3LG5L5053146",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/e13d5b2ca922.html",
-      "year": 2020,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "used",
-      "price": 23904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Kia Sorento ",
-      "vin": "5XYPKDA50LG684511",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/e4de480ac3da.html",
-      "year": 2020,
-      "make": "Kia",
-      "model": "Sorento",
-      "condition": "used",
-      "price": 22908.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2020 Kia Sportage EX AWD *Ltd Avail* NO ACCIDENT! LANE DEPARTURE! HEATED SEATS!in Kelowna",
       "vin": "KNDPNCAC7L7774025",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/5720094e0994.html",
@@ -2901,17 +3038,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Mitsubishi Eclipse Cross Limited Editionin Kelowna",
-      "vin": "JA4AT4AA4LZ611847",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/28f7257d6ef7.html",
-      "year": 2020,
-      "make": "Mitsubishi",
-      "model": "Eclipse Cross",
-      "condition": "used",
-      "price": 20408.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2020 Mitsubishi Outlander ",
       "vin": "JA4AZ2A35LZ611067",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/d1220775320c.html",
@@ -2931,28 +3057,6 @@
       "model": "RVR",
       "condition": "used",
       "price": 23904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Nissan Kicks ",
-      "vin": "3N1CP5BV6L477363",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/4eb8cc79a7b0.html",
-      "year": 2020,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "used",
-      "price": 18904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Nissan Rogue AWD SV HEATED SEATS! BACKUP CAMERA! SUNROOF!in Kelowna",
-      "vin": "5N1AT2MV9LC710994",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/274c7fffba11.html",
-      "year": 2020,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "used",
-      "price": 16904.0,
       "price_currency": "CAD"
     },
     {
@@ -3008,28 +3112,6 @@
       "model": "Forester",
       "condition": "used",
       "price": 25903.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Tesla Model 3 ",
-      "vin": "5YJ3E1EA3LF738807",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/d8e33ae99369.html",
-      "year": 2020,
-      "make": "Tesla",
-      "model": "Model 3",
-      "condition": "used",
-      "price": 29864.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Chevrolet Camaro ",
-      "vin": "1G1FB1RX3M0115376",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/5aa3045c3dd4.html",
-      "year": 2021,
-      "make": "Chevrolet",
-      "model": "Camaro",
-      "condition": "used",
-      "price": 27904.0,
       "price_currency": "CAD"
     },
     {
@@ -3132,28 +3214,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 GMC Yukon ",
-      "vin": "1GKS2AKD4MR438793",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/793f8890287f.html",
-      "year": 2021,
-      "make": "GMC",
-      "model": "Yukon",
-      "condition": "used",
-      "price": 50904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Hyundai Elantra Preferredin Kelowna",
-      "vin": "KMHLM4AG6MU186819",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/3aa6ae779d8f.html",
-      "year": 2021,
-      "make": "Hyundai",
-      "model": "Elantra",
-      "condition": "used",
-      "price": 19908.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2021 Hyundai Elantra ",
       "vin": "KMHLM4AG0MU100131",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/8e1dcb32b469.html",
@@ -3162,6 +3222,17 @@
       "model": "Elantra",
       "condition": "used",
       "price": 18327.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Hyundai Kona 1.6T Urban Edition BLINDSPOT! FORWARD COLLISION! BACKUP CAMERA!in Kelowna",
+      "vin": "KM8K3CA56MU633060",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/fee14cd1d42b.html",
+      "year": 2021,
+      "make": "Hyundai",
+      "model": "Kona",
+      "condition": "used",
+      "price": 19904.0,
       "price_currency": "CAD"
     },
     {
@@ -3330,39 +3401,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Nissan Rogue ",
-      "vin": "5N1AT3BB7MC762365",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/337d0b5f58f9.html",
-      "year": 2021,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "used",
-      "price": 19797.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 RAM 3500 ",
-      "vin": "3C63R3EL5MG691168",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/e6a2c2157f86.html",
-      "year": 2021,
-      "make": "RAM",
-      "model": "3500",
-      "condition": "used",
-      "price": 70904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Subaru Crosstrek ",
-      "vin": "JF2GTABC1M8202051",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/bdef638407b7.html",
-      "year": 2021,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "used",
-      "price": 24908.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2021 Subaru Forester ",
       "vin": "JF2SKEMCXMH545118",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/720b98862140.html",
@@ -3371,17 +3409,6 @@
       "model": "Forester",
       "condition": "used",
       "price": 33527.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Tesla Model 3 ",
-      "vin": "5YJ3E1EA4MF030759",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/3578b90bf8a6.html",
-      "year": 2021,
-      "make": "Tesla",
-      "model": "Model 3",
-      "condition": "used",
-      "price": 34813.0,
       "price_currency": "CAD"
     },
     {
@@ -3429,17 +3456,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Chevrolet Spark ",
-      "vin": "KL8CD6SA2NC024244",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/ff38b8ad0740.html",
-      "year": 2022,
-      "make": "Chevrolet",
-      "model": "Spark",
-      "condition": "used",
-      "price": 19904.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2022 Chevrolet Trax ",
       "vin": "KL7CJKSM8NB544227",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/20e425d6fd2f.html",
@@ -3448,17 +3464,6 @@
       "model": "Trax",
       "condition": "used",
       "price": 22804.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Chrysler Pacifica ",
-      "vin": "2C4RC3BG5NR119914",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/2ae4934895e5.html",
-      "year": 2022,
-      "make": "Chrysler",
-      "model": "Pacifica",
-      "condition": "used",
-      "price": 31894.0,
       "price_currency": "CAD"
     },
     {
@@ -3514,17 +3519,6 @@
       "model": "Explorer",
       "condition": "used",
       "price": 38904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Ford Super Duty F-350 SRW ",
-      "vin": "1FT8W3BT5NEE54300",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/5e4db77ba7ae.html",
-      "year": 2022,
-      "make": "Ford",
-      "model": "Super Duty",
-      "condition": "used",
-      "price": 62904.0,
       "price_currency": "CAD"
     },
     {
@@ -3613,28 +3607,6 @@
       "model": "Sorento",
       "condition": "used",
       "price": 28406.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Kia Soul ",
-      "vin": "KNDJ33AU3N7806931",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/3507ed43964e.html",
-      "year": 2022,
-      "make": "Kia",
-      "model": "Soul",
-      "condition": "used",
-      "price": 18704.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Kia Sportage ",
-      "vin": "KNDPNCAC8N7986936",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/daeb27ec144a.html",
-      "year": 2022,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "used",
-      "price": 23908.0,
       "price_currency": "CAD"
     },
     {
@@ -3803,14 +3775,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Genesis GV80 ",
-      "vin": "KMUHCESC5PU144464",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/a236ca403a98.html",
+      "name": "2023 Hyundai Elantra Luxury IVT SUNROOF! BACKUP CAMERA! BLINDSPOT! ONE OWNER!in Kelowna",
+      "vin": "KMHLN4AGXPU526300",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/6f00db9480a7.html",
       "year": 2023,
-      "make": "Genesis",
-      "model": "GV80",
+      "make": "Hyundai",
+      "model": "Elantra",
       "condition": "used",
-      "price": 57904.0,
+      "price": 21904.0,
       "price_currency": "CAD"
     },
     {
@@ -3822,17 +3794,6 @@
       "model": "Elantra",
       "condition": "used",
       "price": 21904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Hyundai Kona ",
-      "vin": "KM8K2CAB5PU969957",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/1515137f09cb.html",
-      "year": 2023,
-      "make": "Hyundai",
-      "model": "Kona",
-      "condition": "used",
-      "price": 23804.0,
       "price_currency": "CAD"
     },
     {
@@ -3902,17 +3863,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 MINI Countryman ",
-      "vin": "WMZ23BS02P3R39944",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/382a61541dd4.html",
-      "year": 2023,
-      "make": "MINI",
-      "model": "Countryman",
-      "condition": "used",
-      "price": 30904.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 Nissan Qashqai ",
       "vin": "JN1BJ1BWXPW105779",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/dc754a9046f1.html",
@@ -3924,14 +3874,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Volkswagen Atlas ",
-      "vin": "1V2FR2CAXPC544240",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/14fecefed548.html",
+      "name": "2023 Nissan Sentra SV CVT BLIND SPOT! BACKUP CAMERA! HEATED SEATS!in Kelowna",
+      "vin": "3N1AB8CV6PY227118",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/491ddaf3b695.html",
       "year": 2023,
-      "make": "Volkswagen",
-      "model": "Atlas",
+      "make": "Nissan",
+      "model": "Sentra",
       "condition": "used",
-      "price": 40904.0,
+      "price": 16904.0,
       "price_currency": "CAD"
     },
     {
@@ -3990,47 +3940,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Hyundai Elantra Essential IVT BACKUP CAMERA! HEATED SEATS! NO ACCIDENT!in Kelowna",
-      "vin": "KMHLM4DG6RU847784",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/7c81f430f35e.html",
+      "name": "2024 Hyundai Elantra Preferred IVT w/Tech Pkg HEATED SEATS! BACKUP CAMERA! SUNROOF! ONE OWNER!in Kelowna",
+      "vin": "KMHLM4DG1RU845490",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/06d0d5b3fd0a.html",
       "year": 2024,
       "make": "Hyundai",
       "model": "Elantra",
       "condition": "used",
-      "price": 23304.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Kia K5 ",
-      "vin": "5XXG24J22RG253025",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/bc160f41eed4.html",
-      "year": 2024,
-      "make": "Kia",
-      "model": "K5",
-      "condition": "used",
-      "price": 24904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Mitsubishi Eclipse Cross ",
-      "vin": "JA4ATVAA5RZ610933",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/d7a42b0bd361.html",
-      "year": 2024,
-      "make": "Mitsubishi",
-      "model": "Eclipse Cross",
-      "condition": "used",
-      "price": 29904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Mitsubishi Mirage ES CVT BLUETOOTH! GREAT ON GAS!in Kelowna",
-      "vin": "ML32AUHJ7RH038885",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/c9404a352b50.html",
-      "year": 2024,
-      "make": "Mitsubishi",
-      "model": "Mirage",
-      "condition": "used",
-      "price": 17204.0,
+      "price": 21904.0,
       "price_currency": "CAD"
     },
     {
@@ -4100,50 +4017,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Hyundai Accent ",
-      "vin": "KMHLM4DG3SU024719",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/7d8cd244d8bb.html",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Accent",
-      "condition": "used",
-      "price": 25404.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Hyundai Tucson ",
-      "vin": "3KMJCCDE1SE025256",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/2b8ce26437ec.html",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Tucson",
-      "condition": "used",
-      "price": 32904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Hyundai Tucson Hybrid ",
-      "vin": "KM8JCDD11SU320571",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/9002199f48b9.html",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Tucson Hybrid",
-      "condition": "used",
-      "price": 42904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Hyundai Venue ",
-      "vin": "KMHRC8A38SU369492",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/bcc558508a4d.html",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Venue",
-      "condition": "used",
-      "price": 21904.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Jeep Compass ",
       "vin": "3C4NJDBN2ST625850",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/ae17dfcb856c.html",
@@ -4152,61 +4025,6 @@
       "model": "Compass",
       "condition": "used",
       "price": 31904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Jeep Wrangler 4 Door ",
-      "vin": "1C4PJXEN4SW565800",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/21dccfd72cea.html",
-      "year": 2025,
-      "make": "Jeep",
-      "model": "Wrangler",
-      "condition": "used",
-      "price": 54904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Kia K4 ",
-      "vin": "3KPFU4DE2SE149225",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/34a664c60916.html",
-      "year": 2025,
-      "make": "Kia",
-      "model": "K4",
-      "condition": "used",
-      "price": 23656.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Kia Seltos ",
-      "vin": "KNDEUCAA2S7800019",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/b812514380a9.html",
-      "year": 2025,
-      "make": "Kia",
-      "model": "Seltos",
-      "condition": "used",
-      "price": 27904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Kia Sportage ",
-      "vin": "KNDPUCDF0S7383550",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/8daa36339f0c.html",
-      "year": 2025,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "used",
-      "price": 29908.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Mazda CX-5 ",
-      "vin": "JM3KFBCL8S0609503",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/573d1b9fedb9.html",
-      "year": 2025,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "used",
-      "price": 32797.0,
       "price_currency": "CAD"
     },
     {
@@ -4232,94 +4050,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Mazda CX-90 PHEV ",
-      "vin": "JM3KKDHA2S1215505",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/0f7032a60811.html",
-      "year": 2025,
-      "make": "Mazda",
-      "model": "CX-90 PHEV",
-      "condition": "used",
-      "price": 47904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Nissan Frontier ",
-      "vin": "1N6ED1FK8SN612202",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/1499555cd0cf.html",
-      "year": 2025,
-      "make": "Nissan",
-      "model": "Frontier",
-      "condition": "used",
-      "price": 52904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Nissan Kicks ",
-      "vin": "3N8AP6DD9SL422925",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/b8fbabd3266c.html",
-      "year": 2025,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "used",
-      "price": 32904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Nissan Kicks Play ",
-      "vin": "3N1CP5CV5SL487539",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/07712c8d78f6.html",
-      "year": 2025,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "used",
-      "price": 24904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Nissan Rogue ",
-      "vin": "JN8BT3BB7SW159618",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/85476b6a4454.html",
-      "year": 2025,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "used",
-      "price": 28404.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Nissan Sentra ",
-      "vin": "3N1AB8CV1SY210591",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/101c32bbcc8b.html",
-      "year": 2025,
-      "make": "Nissan",
-      "model": "Sentra",
-      "condition": "used",
-      "price": 23904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 RAM 1500 ",
-      "vin": "1C6SRFFP0SN514658",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/1920d5093be8.html",
-      "year": 2025,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "used",
-      "price": 53904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Subaru Forester ",
-      "vin": "JF2SKEHC5SH406974",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/6e5ebba50ffb.html",
-      "year": 2025,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "used",
-      "price": 47904.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Subaru Outback ",
       "vin": "4S4BTHTD6S3118595",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/1efd39d9b01d.html",
@@ -4342,17 +4072,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Volkswagen Taos ",
-      "vin": "3VVUC7B29SM032642",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/d88991e82b95.html",
-      "year": 2025,
-      "make": "Volkswagen",
-      "model": "Taos",
-      "condition": "used",
-      "price": 28404.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Audi A3 ",
       "vin": "WAUGUCGYXTA026407",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/4352825ee3bd.html",
@@ -4361,17 +4080,6 @@
       "model": "A3",
       "condition": "used",
       "price": 37904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado 1500 ",
-      "vin": "2GCUKDED7T1128016",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/5aa4f261f84f.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "used",
-      "price": 54397.0,
       "price_currency": "CAD"
     },
     {
@@ -4430,17 +4138,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Genesis GV80 ",
-      "vin": "KMUHBESB6TU308762",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/85fcfef8e2d9.html",
-      "year": 2026,
-      "make": "Genesis",
-      "model": "GV80",
-      "condition": "used",
-      "price": 77409.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Hyundai Elantra ",
       "vin": "KMHLM4DG4TU138116",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/15d96cd426bc.html",
@@ -4471,17 +4168,6 @@
       "model": "Palisade Hybrid",
       "condition": "used",
       "price": 64904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Santa Fe Hybrid ",
-      "vin": "KM8P2DG17TU178141",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/used/1ec557dcda78.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Santa Fe Hybrid",
-      "condition": "used",
-      "price": 44397.0,
       "price_currency": "CAD"
     },
     {
