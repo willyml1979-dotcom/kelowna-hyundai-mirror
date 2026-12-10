@@ -1,7 +1,7 @@
 {
   "dealership": "Kelowna Hyundai",
-  "generated_at": "2026-12-10T03:12:36",
-  "vehicle_count": 501,
+  "generated_at": "2026-12-10T03:17:56",
+  "vehicle_count": 503,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -4375,14 +4375,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Hyundai Elantra Preferredin Kelowna",
+      "name": "2026 Hyundai Elantra Preferred DISCOUNT $2,848 !! demoin Kelowna",
       "vin": "KMHLM4DG9TU243783",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/new/65ea711c214b.html",
       "year": 2026,
       "make": "Hyundai",
       "model": "Elantra",
       "condition": "new",
-      "price": 29249.0,
+      "price": 29099.0,
       "price_currency": "CAD"
     },
     {
@@ -4397,7 +4397,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Hyundai Elantra Preferredin Kelowna",
+      "name": "2026 Hyundai Elantra Preferred DISCOUNT $2,698 !! demoin Kelowna",
       "vin": "KMHLM4DG6TU248665",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/new/7a8c5ded8719.html",
       "year": 2026,
@@ -4452,6 +4452,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2026 Hyundai Elantra Hybrid Luxuryin Kelowna",
+      "vin": "KMHLN4DJ9TU227396",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/new/bdc497421784.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Elantra Hybrid",
+      "condition": "new",
+      "price": 33999.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New 2026 Hyundai Kona Preferredin Kelowna",
       "vin": "KM8HBCAB7TU478746",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/new/70a2b0f47c84.html",
@@ -4463,14 +4474,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Kona Essential DISCOUNT $2,095 !! demoin Kelowna",
+      "name": "2026 Hyundai Kona Essential DISCOUNT $3,535 !! demoin Kelowna",
       "vin": "KM8HACABXTU493938",
       "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/new/e6d77b85292a.html",
       "year": 2026,
       "make": "Hyundai",
       "model": "Kona",
       "condition": "new",
-      "price": 31412.0,
+      "price": 29962.0,
       "price_currency": "CAD"
     },
     {
@@ -4791,6 +4802,17 @@
       "model": "Venue",
       "condition": "new",
       "price": 27549.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Hyundai Venue Preferredin Kelowna",
+      "vin": "KMHRC8A33VU506794",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-hyundai-mirror/new/2e52494fc93a.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Venue",
+      "condition": "new",
+      "price": 28699.0,
       "price_currency": "CAD"
     }
   ]
